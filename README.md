@@ -1,5 +1,7 @@
 # Pixel Playroom 🕹️
 
+**Live:** <https://d1egs.github.io/pixel-playroom/>
+
 Five classic games in **one self-contained HTML file**. No build step, no accounts, no ads.
 
 | Game | What it is |
