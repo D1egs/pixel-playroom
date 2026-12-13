@@ -1328,7 +1328,7 @@ const App = (function () {
         console.error(e);
         screen.innerHTML = '<div class="center" style="padding:50px 0"><div class="emoji-big">😵</div><h2 style="margin-top:10px">Something broke</h2><p class="muted" style="margin-top:6px">' + esc(e.message) + '</p><button class="btn primary" style="margin-top:16px" data-go="hub">Back to playroom</button></div>';
       }
-      Sound.music(settings.music && settings.sound && id === "hub");
+      Sound.music(settings.music && settings.sound);
     },
   };
   function register(game) {
